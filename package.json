@@ -1,0 +1,37 @@
+{
+  "name": "ngx-drawer-life-cycle-manager-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "ng build ngx-drawer-life-cycle-manager --configuration production",
+    "build:watch": "ng build ngx-drawer-life-cycle-manager --watch --configuration development",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "typecheck": "tsc -p projects/ngx-drawer-life-cycle-manager/tsconfig.lib.json --noEmit && tsc -p projects/ngx-drawer-life-cycle-manager/tsconfig.spec.json --noEmit",
+    "pack:lib": "npm run build && npm pack ./dist/ngx-drawer-life-cycle-manager",
+    "publish:lib": "npm run build && npm publish ./dist/ngx-drawer-life-cycle-manager --access public"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "~16.2.12",
+    "@angular/cli": "~16.2.12",
+    "@angular/common": "~16.2.12",
+    "@angular/compiler": "~16.2.12",
+    "@angular/compiler-cli": "~16.2.12",
+    "@angular/core": "~16.2.12",
+    "@angular/platform-browser": "~16.2.12",
+    "@angular/platform-browser-dynamic": "~16.2.12",
+    "@angular/router": "~16.2.12",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "jest-preset-angular": "^13.1.6",
+    "ng-packagr": "~16.2.3",
+    "rxjs": "~7.8.1",
+    "ts-jest": "^29.1.2",
+    "tslib": "^2.6.2",
+    "typescript": "~5.1.6",
+    "zone.js": "~0.13.3"
+  }
+}

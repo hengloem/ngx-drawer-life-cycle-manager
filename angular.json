@@ -1,0 +1,33 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "newProjectRoot": "projects",
+  "projects": {
+    "ngx-drawer-life-cycle-manager": {
+      "projectType": "library",
+      "root": "projects/ngx-drawer-life-cycle-manager",
+      "sourceRoot": "projects/ngx-drawer-life-cycle-manager/src",
+      "prefix": "ngx",
+      "architect": {
+        "build": {
+          "builder": "@angular-devkit/build-angular:ng-packagr",
+          "options": {
+            "project": "projects/ngx-drawer-life-cycle-manager/ng-package.json"
+          },
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/ngx-drawer-life-cycle-manager/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/ngx-drawer-life-cycle-manager/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        }
+      }
+    }
+  },
+  "cli": {
+    "analytics": false
+  }
+}

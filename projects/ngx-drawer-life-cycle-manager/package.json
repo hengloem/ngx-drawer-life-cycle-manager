@@ -1,0 +1,31 @@
+{
+  "name": "ngx-drawer-life-cycle-manager",
+  "version": "1.0.0",
+  "description": "Zero-boilerplate, leak-free drawer lifecycle manager for Angular (Angular Material MatDrawer/MatSidenav, PrimeNG, NG-ZORRO, and custom drawers).",
+  "keywords": [
+    "angular",
+    "ngx",
+    "drawer",
+    "sidenav",
+    "mat-drawer",
+    "lifecycle",
+    "rxjs",
+    "state-management",
+    "angular-material"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@angular/common": ">=16.0.0",
+    "@angular/core": ">=16.0.0",
+    "rxjs": "^7.5.0"
+  },
+  "peerDependenciesMeta": {
+    "@angular/router": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "sideEffects": false
+}
