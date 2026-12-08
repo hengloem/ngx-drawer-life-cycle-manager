@@ -320,6 +320,24 @@ scope.dispose();
 
 ---
 
+## Interactive Demo
+
+An interactive Angular demo application lives in `projects/demo` and showcases all major library features live (shared multi-key drawer, typed `afterClosed()` results, async `beforeClose` dirty-form guard with backdrop/ESC recovery, `onCloseSignal()` & `track()` stream cancellation, `updateData()`, nested parent-child cascade closing, headless CSS drawer, `createCustomDrawerAdapter()`, standalone `DrawerLifecycleScope`, and `connectRouter()` navigation auto-close) alongside a real-time Lifecycle Inspector.
+
+```bash
+npm install
+npm start          # or: npm run start:demo
+# Open http://localhost:4200
+```
+
+Build the demo bundle for production:
+
+```bash
+npm run build:demo
+```
+
+---
+
 ## Building & Publishing
 
 ```bash
