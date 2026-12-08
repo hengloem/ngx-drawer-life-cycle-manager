@@ -336,6 +336,14 @@ Build the demo bundle for production:
 npm run build:demo
 ```
 
+### Deploying the Demo to Vercel
+
+This repository includes a preconfigured `vercel.json` targeting the demo app (`npm run build:demo` -> `dist/demo`) with SPA fallback rewrites for Angular routes (`/workbench`, `/router-test`):
+
+1. Import this repository in Vercel (keep the root directory as `.`).
+2. Vercel automatically reads `vercel.json` (no manual build/output overrides needed).
+3. If your Vercel project defaults to Node 22+, set **Node.js Version** to **20.x** in Project Settings (or via `engines.node`) for best compatibility with Angular 16.
+
 ---
 
 ## Building & Publishing
