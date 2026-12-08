@@ -25,9 +25,13 @@ import { DemoEventLogService } from './services/demo-event-log.service';
     <header class="topbar">
       <div class="topbar-inner">
         <div class="brand">
-          <div class="brand-mark" aria-hidden="true">
-            <span></span>
-          </div>
+          <img
+            class="brand-logo"
+            src="logo.png"
+            alt="ngx-drawer-life-cycle-manager logo"
+            width="40"
+            height="40"
+          />
           <div>
             <h1>ngx-drawer-life-cycle-manager</h1>
             <p>Interactive Lifecycle &amp; Pattern Showcase</p>
@@ -121,22 +125,12 @@ import { DemoEventLogService } from './services/demo-event-log.service';
         gap: 12px;
       }
 
-      .brand-mark {
-        width: 34px;
-        height: 34px;
-        border-radius: 9px;
-        background: linear-gradient(135deg, #4f46e5, #6366f1);
-        padding: 5px;
-        display: flex;
-        justify-content: flex-end;
-        box-shadow: 0 4px 12px rgba(79, 70, 229, 0.28);
-      }
-
-      .brand-mark span {
-        width: 11px;
-        height: 100%;
-        border-radius: 3px;
-        background: #ffffff;
+      .brand-logo {
+        width: 40px;
+        height: 40px;
+        object-fit: cover;
+        display: block;
+        flex-shrink: 0;
       }
 
       .brand h1 {

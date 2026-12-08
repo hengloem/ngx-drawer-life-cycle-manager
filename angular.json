@@ -42,7 +42,9 @@
               "zone.js"
             ],
             "tsConfig": "projects/demo/tsconfig.app.json",
-            "assets": [],
+            "assets": [
+              "projects/demo/src/logo.png"
+            ],
             "styles": [
               "projects/demo/src/styles.css"
             ],
