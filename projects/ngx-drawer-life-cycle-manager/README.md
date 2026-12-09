@@ -4,6 +4,9 @@ Zero-boilerplate, leak-free drawer lifecycle management for Angular 16+.
 
 Works seamlessly with **Angular Material (`MatDrawer` / `MatSidenav`)**, **PrimeNG**, **NG-ZORRO**, or **pure CSS/Tailwind drawers** — with zero hard UI-library dependencies.
 
+- **Live Demo:** https://ngx-drawer-life-cycle-manager.vercel.app/workbench
+- **Repository:** https://github.com/hengloem/ngx-drawer-life-cycle-manager
+
 ## Why this package exists
 
 Managing drawers across a real Angular app usually leads to subtle lifecycle bugs:

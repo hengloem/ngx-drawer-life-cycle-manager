@@ -4,6 +4,9 @@ Zero-boilerplate, leak-free drawer lifecycle management for Angular 16+.
 
 Works seamlessly with **Angular Material (`MatDrawer` / `MatSidenav`)**, **PrimeNG**, **NG-ZORRO**, or **pure CSS/Tailwind drawers** — with zero hard UI-library dependencies.
 
+- **Live Demo:** https://ngx-drawer-life-cycle-manager.vercel.app/workbench
+- **Repository:** https://github.com/hengloem/ngx-drawer-life-cycle-manager
+
 ## Why this package exists
 
 Managing drawers across a real Angular app usually leads to subtle lifecycle bugs:
@@ -321,6 +324,8 @@ scope.dispose();
 ---
 
 ## Interactive Demo
+
+Try the live demo at [ngx-drawer-life-cycle-manager.vercel.app/workbench](https://ngx-drawer-life-cycle-manager.vercel.app/workbench).
 
 An interactive Angular demo application lives in `projects/demo` and showcases all major library features live (shared multi-key drawer, typed `afterClosed()` results, async `beforeClose` dirty-form guard with backdrop/ESC recovery, `onCloseSignal()` & `track()` stream cancellation, `updateData()`, nested parent-child cascade closing, headless CSS drawer, `createCustomDrawerAdapter()`, standalone `DrawerLifecycleScope`, and `connectRouter()` navigation auto-close) alongside a real-time Lifecycle Inspector.
 

@@ -2,6 +2,14 @@
   "name": "ngx-drawer-life-cycle-manager-workspace",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://ngx-drawer-life-cycle-manager.vercel.app/workbench",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hengloem/ngx-drawer-life-cycle-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hengloem/ngx-drawer-life-cycle-manager/issues"
+  },
   "scripts": {
     "start": "ng serve demo",
     "start:demo": "ng serve demo",
